@@ -11,6 +11,11 @@
    - RAM: 16GB
 3. You are using the 'Hybrid' mode in `supergfxctl` or `envycontrol`
 4. You already have `qemu` and `virt-manager` installed.
+5. You are using GRUB as your bootloader and `mkinitcpio` to generate your initramfs.
+6. You have Intel VT-x and VT-d enabled in the BIOS.
+7. You have a working libvirt system connection (`qemu:///system`) in `virt-manager` and an active NAT network for the VM.
+8. You have `modconf` in the `HOOKS` array in `/etc/mkinitcpio.conf`.
+9. If you plan on using the optional VMX setting in Step 2, you have nested virtualization enabled on the Linux host.
 
 # Files required:
 
