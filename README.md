@@ -605,3 +605,5 @@ And there we have it.
 A Windows 11 VM with full GPU passthrough running directly on our laptop without the need for an external monitor!!!!
 
 
+**NOTE:** I also created a script called `gpu-toggle.sh` to switch my gpu from being bound to `vfio-pci` and `nvidia` without a reboot. I have included it in the root of the GitHub repo.
+
