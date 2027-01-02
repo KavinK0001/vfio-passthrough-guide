@@ -2,6 +2,8 @@
 # RTX 3050 driver switch for Arch and win11.
 set -euo pipefail
 export LC_ALL=C PATH=/usr/bin:/usr/sbin:/bin:/sbin
+
+# The vm's name within libvirt is assumed to be win11. You can change this according to your convenience
 vm=win11
 pci=0000:01:00.0
 dev=/sys/bus/pci/devices/$pci
